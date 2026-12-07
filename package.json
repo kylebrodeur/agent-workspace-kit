@@ -1,6 +1,6 @@
 {
   "name": "agent-workspace-kit",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "type": "module",
   "description": "Manifest-driven multi-agent workspace launcher: one team.json describes the team, and the launcher validates it and runs one agent per pane in a Zellij layout.",
   "keywords": [
